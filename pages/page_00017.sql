@@ -1,0 +1,489 @@
+prompt --application/pages/page_00017
+begin
+wwv_flow_imp_page.create_page(
+ p_id=>17
+,p_name=>unistr('\05E6\05E4\05D9\05D4 \05D1\05D1\05E7\05E9\05D5\05EA \05D4\05D9\05E2\05D3\05E8\05D5\05EA')
+,p_alias=>unistr('\05D1\05E7\05E9\05D5\05EA-\05D7\05D5\05E4\05E9\05D4-\05D5\05E1\05D9\05D3\05D5\05E8\05D9\05DD')
+,p_step_title=>unistr('\05E6\05E4\05D9\05D4 \05D1\05D1\05E7\05E9\05D5\05EA \05D4\05D9\05E2\05D3\05E8\05D5\05EA')
+,p_autocomplete_on_off=>'OFF'
+,p_step_template=>4073832297226169690
+,p_page_template_options=>'#DEFAULT#'
+,p_required_role=>wwv_flow_imp.id(14770194224096251558)
+,p_protection_level=>'C'
+,p_page_component_map=>'18'
+,p_created_on=>wwv_flow_imp.dz('20260531085633Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20260610132033Z')
+,p_created_by=>'HILLEL'
+,p_last_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_plug(
+ p_id=>wwv_flow_imp.id(13981175448698049768)
+,p_plug_name=>'Breadcrumb'
+,p_static_id=>'breadcrumb'
+,p_region_template_options=>'#DEFAULT#:t-BreadcrumbRegion--useBreadcrumbTitle'
+,p_component_template_options=>'#DEFAULT#'
+,p_plug_template=>2532939663579242476
+,p_plug_display_sequence=>10
+,p_plug_display_point=>'REGION_POSITION_01'
+,p_plug_item_display_point=>'ABOVE'
+,p_menu_id=>wwv_flow_imp.id(13084252499841091078)
+,p_plug_source_type=>'NATIVE_BREADCRUMB'
+,p_menu_template_id=>4073839682315169711
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_plug(
+ p_id=>wwv_flow_imp.id(13981168409452049750)
+,p_plug_name=>unistr('\05E6\05E4\05D9\05D4 \05D1\05D1\05E7\05E9\05D5\05EA \05D4\05D9\05E2\05D3\05E8\05D5\05EA')
+,p_static_id=>unistr('\05D1\05E7\05E9\05D5\05EA-\05D7\05D5\05E4\05E9\05D4-\05D5\05E1\05D9\05D3\05D5\05E8\05D9\05DD')
+,p_title=>unistr('\05E6\05E4\05D9\05D4 \05D1\05D1\05E7\05E9\05D5\05EA \05D4\05D9\05E2\05D3\05E8\05D5\05EA')
+,p_region_template_options=>'#DEFAULT#:t-IRR-region--hideHeader js-addHiddenHeadingRoleDesc'
+,p_plug_template=>2102002977963900996
+,p_plug_display_sequence=>10
+,p_plug_item_display_point=>'ABOVE'
+,p_query_type=>'SQL'
+,p_plug_source=>'SELECT request_id, soldier_id, start_date, end_date, reason, status, approver_user, action_date, CASE WHEN :APP_USER IN (SELECT id FROM soldiers WHERE role IN (''RAMAD'', ''RASHATZ'')) THEN ''<button type="button" class="t-Button t-Button--success t-Butto'
+||unistr('n--simple btn-approve" data-id="''||request_id||''">\05DE\05D0\05D5\05E9\05E8</button>'' ELSE '''' END as approve_btn, CASE WHEN :APP_USER IN (SELECT id FROM soldiers WHERE role IN (''RAMAD'', ''RASHATZ'')) THEN ''<button type="button" class="t-Button t-Button--danger t-Button--s')
+||unistr('imple btn-reject" data-id="''||request_id||''">\05DC\05D0 \05DE\05D0\05D5\05E9\05E8</button>'' ELSE '''' END as reject_btn FROM vacation_requests WHERE :APP_USER IN (SELECT id FROM soldiers WHERE role IN (''RAMAD'', ''RASHATZ'')) OR soldier_id = :APP_USER')
+,p_plug_source_type=>'NATIVE_IR'
+,p_prn_content_disposition=>'ATTACHMENT'
+,p_prn_units=>'INCHES'
+,p_prn_paper_size=>'LETTER'
+,p_prn_width=>11
+,p_prn_height=>8.5
+,p_prn_orientation=>'HORIZONTAL'
+,p_prn_page_header=>unistr('\05E6\05E4\05D9\05D4 \05D1\05D1\05E7\05E9\05D5\05EA \05D4\05D9\05E2\05D3\05E8\05D5\05EA')
+,p_prn_page_header_font_color=>'#000000'
+,p_prn_page_header_font_family=>'Helvetica'
+,p_prn_page_header_font_weight=>'normal'
+,p_prn_page_header_font_size=>'12'
+,p_prn_page_footer_font_color=>'#000000'
+,p_prn_page_footer_font_family=>'Helvetica'
+,p_prn_page_footer_font_weight=>'normal'
+,p_prn_page_footer_font_size=>'12'
+,p_prn_header_bg_color=>'#EEEEEE'
+,p_prn_header_font_color=>'#000000'
+,p_prn_header_font_family=>'Helvetica'
+,p_prn_header_font_weight=>'bold'
+,p_prn_header_font_size=>'10'
+,p_prn_body_bg_color=>'#FFFFFF'
+,p_prn_body_font_color=>'#000000'
+,p_prn_body_font_family=>'Helvetica'
+,p_prn_body_font_weight=>'normal'
+,p_prn_body_font_size=>'10'
+,p_prn_border_width=>.5
+,p_prn_page_header_alignment=>'CENTER'
+,p_prn_page_footer_alignment=>'CENTER'
+,p_prn_border_color=>'#666666'
+,p_ai_enabled=>false
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610130910Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'10'
+);
+wwv_flow_imp_page.create_worksheet(
+ p_id=>wwv_flow_imp.id(13981168528517049750)
+,p_max_row_count_message=>'The maximum row count for this report is #MAX_ROW_COUNT# rows.  Please apply a filter to reduce the number of records in your query.'
+,p_no_data_found_message=>'No data found.'
+,p_pagination_type=>'ROWS_X_TO_Y'
+,p_pagination_display_pos=>'BOTTOM_RIGHT'
+,p_report_list_mode=>'TABS'
+,p_lazy_loading=>false
+,p_show_detail_link=>'N'
+,p_show_notify=>'Y'
+,p_download_formats=>'CSV:HTML:XLSX:PDF'
+,p_enable_mail_download=>'Y'
+,p_internal_uid=>5231620145595334269
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610130909Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'10'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(13981173348960049765)
+,p_db_column_name=>'ACTION_DATE'
+,p_display_order=>100
+,p_column_identifier=>'J'
+,p_column_label=>unistr('\05EA\05D0\05E8\05D9\05DA \05E4\05E2\05D5\05DC\05D4')
+,p_column_type=>'DATE'
+,p_heading_alignment=>'LEFT'
+,p_format_mask=>'DD-MON-YYYY'
+,p_tz_dependent=>'N'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602125528Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(13981172926308049763)
+,p_db_column_name=>'APPROVER_USER'
+,p_display_order=>90
+,p_column_identifier=>'I'
+,p_column_label=>unistr('\05DE\05E9\05EA\05DE\05E9 \05DE\05D0\05E9\05E8')
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602082836Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(176901333629974532726)
+,p_db_column_name=>'APPROVE_BTN'
+,p_display_order=>4
+,p_column_identifier=>'K'
+,p_column_label=>'Approve Btn'
+,p_column_type=>'STRING'
+,p_display_text_as=>'WITHOUT_MODIFICATION'
+,p_heading_alignment=>'LEFT'
+,p_display_condition_type=>'EXISTS'
+,p_display_condition=>'SELECT 1 FROM soldiers WHERE id = :APP_USER AND role IN (''RAMAD'', ''RASHATZ'')'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531091651Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610125920Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(13981171714974049760)
+,p_db_column_name=>'END_DATE'
+,p_display_order=>60
+,p_column_identifier=>'F'
+,p_column_label=>unistr('\05EA\05D0\05E8\05D9\05DA \05E1\05D9\05D5\05DD')
+,p_column_type=>'DATE'
+,p_heading_alignment=>'LEFT'
+,p_format_mask=>'DD-MON-YYYY'
+,p_tz_dependent=>'N'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602125528Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(13981172088474049761)
+,p_db_column_name=>'REASON'
+,p_display_order=>70
+,p_column_identifier=>'G'
+,p_column_label=>unistr('\05E1\05D9\05D1\05D4')
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602082836Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(176901333740615532727)
+,p_db_column_name=>'REJECT_BTN'
+,p_display_order=>6
+,p_column_identifier=>'L'
+,p_column_label=>'Reject Btn'
+,p_column_type=>'STRING'
+,p_display_text_as=>'WITHOUT_MODIFICATION'
+,p_heading_alignment=>'LEFT'
+,p_display_condition_type=>'EXISTS'
+,p_display_condition=>'SELECT 1 FROM soldiers WHERE id = :APP_USER AND role IN (''RAMAD'', ''RASHATZ'')'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531091651Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610125920Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(13981169764336049754)
+,p_db_column_name=>'REQUEST_ID'
+,p_display_order=>20
+,p_is_primary_key=>'Y'
+,p_column_identifier=>'A'
+,p_column_label=>'Request ID'
+,p_column_type=>'NUMBER'
+,p_display_text_as=>'HIDDEN_ESCAPE_SC'
+,p_use_as_row_header=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602082836Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(14457094219795631885)
+,p_db_column_name=>'SOLDIER_ID'
+,p_display_order=>10
+,p_column_identifier=>'M'
+,p_column_label=>unistr('\05E9\05DD \05D7\05D9\05D9\05DC')
+,p_column_type=>'NUMBER'
+,p_display_text_as=>'LOV_ESCAPE_SC'
+,p_heading_alignment=>'LEFT'
+,p_rpt_named_lov=>wwv_flow_imp.id(14228715136447363031)
+,p_rpt_show_filter_lov=>'1'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260602082436Z')
+,p_updated_on=>wwv_flow_imp.dz('20260604120051Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(13981171363927049759)
+,p_db_column_name=>'START_DATE'
+,p_display_order=>50
+,p_column_identifier=>'E'
+,p_column_label=>unistr('\05EA\05D0\05E8\05D9\05DA \05D4\05EA\05D7\05DC\05D4')
+,p_column_type=>'DATE'
+,p_heading_alignment=>'LEFT'
+,p_format_mask=>'DD-MON-YYYY'
+,p_tz_dependent=>'N'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602125528Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(13981172531552049762)
+,p_db_column_name=>'STATUS'
+,p_display_order=>80
+,p_column_identifier=>'H'
+,p_column_label=>unistr('\05E1\05D8\05D8\05D5\05E1')
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602082836Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_rpt(
+ p_id=>wwv_flow_imp.id(13976543292391713516)
+,p_application_user=>'APXWS_DEFAULT'
+,p_report_seq=>10
+,p_report_alias=>'primary'
+,p_status=>'PUBLIC'
+,p_is_default=>'Y'
+,p_report_columns=>'APPROVE_BTN:REJECT_BTN:SOLDIER_ID:START_DATE:END_DATE:REASON:STATUS:APPROVER_USER:ACTION_DATE'
+,p_created_on=>wwv_flow_imp.dz('20260531085819Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610130909Z')
+,p_created_by=>unistr('\05D4\05DC\05DC@')
+,p_updated_by=>'10'
+);
+wwv_flow_imp_page.create_page_button(
+ p_id=>wwv_flow_imp.id(13981173709334049766)
+,p_button_sequence=>10
+,p_button_plug_id=>wwv_flow_imp.id(13981168409452049750)
+,p_button_name=>'CREATE'
+,p_static_id=>'create'
+,p_show_as_disabled=>false
+,p_button_action=>'REDIRECT_PAGE'
+,p_button_template_options=>'#DEFAULT#'
+,p_button_template_id=>4073839297780169708
+,p_button_is_hot=>'Y'
+,p_button_image_alt=>unistr('\05D9\05E6\05D9\05E8\05EA \05D1\05E7\05E9\05D4 ')
+,p_button_position=>'RIGHT_OF_IR_SEARCH_BAR'
+,p_button_redirect_url=>'f?p=&APP_ID.:20:&APP_SESSION.::&DEBUG.:20::'
+,p_security_scheme=>wwv_flow_imp.id(14770047893662900613)
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610115858Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_item(
+ p_id=>wwv_flow_imp.id(176901333850184532728)
+,p_name=>'P17_SELECTED_ID'
+,p_item_sequence=>10
+,p_item_plug_id=>wwv_flow_imp.id(13981168409452049750)
+,p_source_type=>'ALWAYS_NULL'
+,p_display_as=>'NATIVE_HIDDEN'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'value_protected', 'Y')).to_clob
+,p_created_on=>wwv_flow_imp.dz('20260531094744Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531094744Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_event(
+ p_id=>wwv_flow_imp.id(176901333981256532729)
+,p_name=>'Approve Request Action'
+,p_static_id=>'approve-request-action'
+,p_event_sequence=>20
+,p_triggering_element_type=>'JQUERY_SELECTOR'
+,p_triggering_element=>'.btn-approve'
+,p_bind_type=>'live'
+,p_execution_type=>'IMMEDIATE'
+,p_bind_event_type=>'click'
+,p_created_on=>wwv_flow_imp.dz('20260531095028Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610132033Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_action(
+ p_id=>wwv_flow_imp.id(176901334071197532730)
+,p_event_id=>wwv_flow_imp.id(176901333981256532729)
+,p_event_result=>'TRUE'
+,p_action_sequence=>10
+,p_execute_on_page_init=>'N'
+,p_name=>'Execute JavaScript Code'
+,p_static_id=>'execute-javascript-code'
+,p_action=>'NATIVE_JAVASCRIPT_CODE'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'js_code', '$s(''P17_SELECTED_ID'', $(this.triggeringElement).data(''id''));')).to_clob
+,p_created_on=>wwv_flow_imp.dz('20260531095028Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531095028Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_action(
+ p_id=>wwv_flow_imp.id(176901334166882532731)
+,p_event_id=>wwv_flow_imp.id(176901333981256532729)
+,p_event_result=>'TRUE'
+,p_action_sequence=>20
+,p_execute_on_page_init=>'N'
+,p_name=>'Execute Server-side Code'
+,p_static_id=>'execute-server-side-code'
+,p_action=>'NATIVE_EXECUTE_PLSQL_CODE'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'items_to_submit', 'P17_SELECTED_ID',
+  'language', 'PLSQL',
+  'plsql_code', unistr('begin if app_security.has_permission(:APP_USER, ''VACATION_REQUEST_APPROVE'') then update vacation_requests set status = ''\05DE\05D0\05D5\05E9\05E8'', approver_user = (select first_name || '' '' || last_name from soldiers where id = :APP_USER), action_date = SYSDATE where re')
+||'quest_id = :P17_SELECTED_ID; end if; end;',
+  'show_processing', 'N')).to_clob
+,p_wait_for_result=>'Y'
+,p_created_on=>wwv_flow_imp.dz('20260531095138Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610132033Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_action(
+ p_id=>wwv_flow_imp.id(13988779401237037482)
+,p_event_id=>wwv_flow_imp.id(176901333981256532729)
+,p_event_result=>'TRUE'
+,p_action_sequence=>30
+,p_execute_on_page_init=>'N'
+,p_name=>'Refresh'
+,p_static_id=>'refresh'
+,p_action=>'NATIVE_REFRESH'
+,p_affected_elements_type=>'REGION'
+,p_affected_region_id=>wwv_flow_imp.id(13981168409452049750)
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'maintain_pagination', 'N')).to_clob
+,p_created_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_event(
+ p_id=>wwv_flow_imp.id(13981174123114049766)
+,p_name=>'Edit Report - Dialog Closed'
+,p_static_id=>'edit-report-dialog-closed'
+,p_event_sequence=>10
+,p_triggering_element_type=>'REGION'
+,p_triggering_region_id=>wwv_flow_imp.id(13981168409452049750)
+,p_bind_type=>'bind'
+,p_execution_type=>'IMMEDIATE'
+,p_bind_event_type=>'apexafterclosedialog'
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_action(
+ p_id=>wwv_flow_imp.id(13981174516982049767)
+,p_event_id=>wwv_flow_imp.id(13981174123114049766)
+,p_event_result=>'TRUE'
+,p_action_sequence=>10
+,p_execute_on_page_init=>'N'
+,p_static_id=>'native-refresh'
+,p_action=>'NATIVE_REFRESH'
+,p_affected_elements_type=>'REGION'
+,p_affected_region_id=>wwv_flow_imp.id(13981168409452049750)
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'maintain_pagination', 'N')).to_clob
+,p_created_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531085634Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_event(
+ p_id=>wwv_flow_imp.id(13988779544580037483)
+,p_name=>'Reject Request Action'
+,p_static_id=>'reject-request-action'
+,p_event_sequence=>30
+,p_triggering_element_type=>'JQUERY_SELECTOR'
+,p_triggering_element=>'.btn-reject'
+,p_bind_type=>'live'
+,p_execution_type=>'IMMEDIATE'
+,p_bind_event_type=>'click'
+,p_created_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610132033Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_action(
+ p_id=>wwv_flow_imp.id(13988779649968037484)
+,p_event_id=>wwv_flow_imp.id(13988779544580037483)
+,p_event_result=>'TRUE'
+,p_action_sequence=>10
+,p_execute_on_page_init=>'N'
+,p_name=>'Execute JavaScript Code'
+,p_static_id=>'execute-javascript-code'
+,p_action=>'NATIVE_JAVASCRIPT_CODE'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'js_code', '$s(''P17_SELECTED_ID'', $(this.triggeringElement).data(''id''));')).to_clob
+,p_created_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_action(
+ p_id=>wwv_flow_imp.id(13988779709965037485)
+,p_event_id=>wwv_flow_imp.id(13988779544580037483)
+,p_event_result=>'TRUE'
+,p_action_sequence=>20
+,p_execute_on_page_init=>'N'
+,p_name=>'Execute Server-side Code'
+,p_static_id=>'execute-server-side-code'
+,p_action=>'NATIVE_EXECUTE_PLSQL_CODE'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'items_to_submit', 'P17_SELECTED_ID',
+  'language', 'PLSQL',
+  'plsql_code', unistr('begin if app_security.has_permission(:APP_USER, ''VACATION_REQUEST_APPROVE'') then update vacation_requests set status = ''\05DC\05D0 \05DE\05D0\05D5\05E9\05E8'', approver_user = (select first_name || '' '' || last_name from soldiers where id = :APP_USER), action_date = SYSDATE where')
+||' request_id = :P17_SELECTED_ID; end if; end;',
+  'show_processing', 'N')).to_clob
+,p_wait_for_result=>'Y'
+,p_created_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_updated_on=>wwv_flow_imp.dz('20260610132033Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+wwv_flow_imp_page.create_page_da_action(
+ p_id=>wwv_flow_imp.id(13988779836057037486)
+,p_event_id=>wwv_flow_imp.id(13988779544580037483)
+,p_event_result=>'TRUE'
+,p_action_sequence=>30
+,p_execute_on_page_init=>'N'
+,p_name=>'Refresh'
+,p_static_id=>'refresh'
+,p_action=>'NATIVE_REFRESH'
+,p_affected_elements_type=>'REGION'
+,p_affected_region_id=>wwv_flow_imp.id(13981168409452049750)
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'maintain_pagination', 'N')).to_clob
+,p_created_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_updated_on=>wwv_flow_imp.dz('20260531095542Z')
+,p_created_by=>'HILLEL'
+,p_updated_by=>'HILLEL'
+);
+end;
+/

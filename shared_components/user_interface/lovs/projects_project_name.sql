@@ -1,0 +1,21 @@
+prompt --application/shared_components/user_interface/lovs/projects_project_name
+begin
+wwv_flow_imp_shared.create_list_of_values(
+ p_id=>wwv_flow_imp.id(13084413150756092340)
+,p_lov_name=>'PROJECTS.PROJECT_NAME'
+,p_static_id=>'projects-project-name'
+,p_source_type=>'TABLE'
+,p_location=>'LOCAL'
+,p_query_table=>'PROJECTS'
+,p_return_column_name=>'ID'
+,p_display_column_name=>'PROJECT_NAME'
+,p_default_sort_column_name=>'PROJECT_NAME'
+,p_default_sort_direction=>'ASC'
+,p_version_scn=>'SH256:9nRfx0bPrnLfHXlwHqUplFsBjwE8Sznbccqs-SC4NuQ'
+,p_created_on=>wwv_flow_imp.dz('20260528060340Z')
+,p_updated_on=>wwv_flow_imp.dz('20260528060340Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+end;
+/

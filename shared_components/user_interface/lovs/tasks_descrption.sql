@@ -1,0 +1,21 @@
+prompt --application/shared_components/user_interface/lovs/tasks_descrption
+begin
+wwv_flow_imp_shared.create_list_of_values(
+ p_id=>wwv_flow_imp.id(13084438717131092614)
+,p_lov_name=>'TASKS.DESCRPTION'
+,p_static_id=>'tasks-title'
+,p_source_type=>'TABLE'
+,p_location=>'LOCAL'
+,p_query_table=>'TASKS'
+,p_return_column_name=>'ID'
+,p_display_column_name=>'DESCRIPTION'
+,p_default_sort_column_name=>'DESCRIPTION'
+,p_default_sort_direction=>'ASC'
+,p_version_scn=>'SH256:X-C_sfzFM2ABtd4wWWyhAEKroGR9_hqoOOFOiNlrON8'
+,p_created_on=>wwv_flow_imp.dz('20260528060342Z')
+,p_updated_on=>wwv_flow_imp.dz('20260602090514Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+end;
+/

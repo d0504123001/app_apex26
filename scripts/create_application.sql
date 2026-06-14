@@ -1,0 +1,67 @@
+prompt --application/create_application
+begin
+wwv_imp_workspace.create_flow(
+ p_id=>wwv_flow.g_flow_id
+,p_owner=>nvl(wwv_flow_application_install.get_schema,'WKSP_MYTESTAPEX2026')
+,p_name=>nvl(wwv_flow_application_install.get_application_name,unistr('\05E0\05D9\05D4\05D5\05DC \05DE\05E9\05D9\05DE\05D5\05EA - \05DE\05D3\05D5\05E8 \05E4\05E8\05D5\05D9\05E7\05D8\05D9\05DD-\05DE\05E7\05D5\05E8 (Working Copy: DAVID)'))
+,p_alias=>nvl(wwv_flow_application_install.get_application_alias,unistr('\05D0\05E4\05DC\05D9\05E7\05E6\05D9\05D9\05EA-\05DE\05E7\05D5\05E827084'))
+,p_page_view_logging=>'YES'
+,p_page_protection_enabled_y_n=>'Y'
+,p_checksum_salt=>'CEF949C9F87699E51854E754A8BAEEADE6DC597E1FE1DFE765BA9EDF590130BB'
+,p_bookmark_checksum_function=>'SH512'
+,p_compatibility_mode=>'26.1'
+,p_flow_language=>'he'
+,p_flow_language_derived_from=>'FLOW_PRIMARY_LANGUAGE'
+,p_allow_feedback_yn=>'Y'
+,p_date_format=>'DS'
+,p_timestamp_format=>'DS'
+,p_timestamp_tz_format=>'DS'
+,p_flow_image_prefix=>nvl(wwv_flow_application_install.get_image_prefix,'')
+,p_authentication_id=>wwv_flow_imp.id(13129766614535026240)
+,p_application_tab_set=>1
+,p_logo_type=>'T'
+,p_logo_text=>unistr('\05E0\05D9\05D4\05D5\05DC \05DE\05E9\05D9\05DE\05D5\05EA - \05DE\05D3\05D5\05E8 \05E4\05E8\05D5\05D9\05E7\05D8\05D9\05DD')
+,p_proxy_server=>nvl(wwv_flow_application_install.get_proxy,'')
+,p_no_proxy_domains=>nvl(wwv_flow_application_install.get_no_proxy_domains,'')
+,p_flow_version=>'Release 1.0'
+,p_flow_status=>'AVAILABLE_W_EDIT_LINK'
+,p_browser_cache=>'N'
+,p_browser_frame=>'D'
+,p_authorize_batch_job=>'N'
+,p_rejoin_existing_sessions=>'N'
+,p_csv_encoding=>'Y'
+,p_substitution_string_01=>'APP_NAME'
+,p_substitution_value_01=>unistr('\05DE\05E0\05D4\05DC \05DE\05E9\05D9\05DE\05D5\05EA \05DE\05D3\05D5\05E8.1')
+,p_created_on=>wwv_flow_imp.dz('20260528060327Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20260614072012Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_last_updated_by=>'D0504123001@GMAIL.COM'
+,p_file_prefix=>nvl(wwv_flow_application_install.get_static_app_file_prefix,'')
+,p_files_version=>2461193125438
+,p_version_scn=>'15778264447242'
+,p_print_server_type=>'INSTANCE'
+,p_file_storage=>'DB'
+,p_is_pwa=>'Y'
+,p_pwa_is_installable=>'N'
+,p_pwa_is_push_enabled=>'N'
+,p_working_copy_created_on=>to_date('20260614072012','YYYYMMDDHH24MISS')
+,p_working_copy_created_by=>'D0504123001@GMAIL.COM'
+,p_working_copy_name=>'DAVID'
+,p_theme_id=>42
+,p_home_url=>'f?p=&APP_ID.:1:&APP_SESSION.::&DEBUG.:::'
+,p_login_url=>'f?p=&APP_ID.:LOGIN:&APP_SESSION.::&DEBUG.:::'
+,p_theme_style_by_user_pref=>false
+,p_built_with_love=>false
+,p_global_page_id=>0
+,p_navigation_list_id=>wwv_flow_imp.id(13084253080043091079)
+,p_navigation_list_position=>'SIDE'
+,p_navigation_list_template_id=>2469215554099805162
+,p_nav_list_template_options=>'#DEFAULT#:js-defaultCollapsed:js-navCollapsed--hidden:t-TreeNav--styleA'
+,p_nav_bar_type=>'LIST'
+,p_nav_bar_list_id=>wwv_flow_imp.id(13084253859227091085)
+,p_nav_bar_list_template_id=>2849019392706229583
+,p_nav_bar_template_options=>'#DEFAULT#'
+,p_translation_method=>'TEXT_MESSAGES'
+);
+end;
+/

@@ -1,0 +1,21 @@
+prompt --application/shared_components/user_interface/lovs/teams_team_name
+begin
+wwv_flow_imp_shared.create_list_of_values(
+ p_id=>wwv_flow_imp.id(13084278149925091190)
+,p_lov_name=>'TEAMS.TEAM_NAME'
+,p_static_id=>'teams-team-name'
+,p_source_type=>'TABLE'
+,p_location=>'LOCAL'
+,p_query_table=>'TEAMS'
+,p_return_column_name=>'ID'
+,p_display_column_name=>'TEAM_NAME'
+,p_default_sort_column_name=>'TEAM_NAME'
+,p_default_sort_direction=>'ASC'
+,p_version_scn=>'SH256:cHq8TN9dNg8zugAJh9i2lfkURdUqlhHmITP1JMCtqAo'
+,p_created_on=>wwv_flow_imp.dz('20260528060328Z')
+,p_updated_on=>wwv_flow_imp.dz('20260528060328Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+end;
+/

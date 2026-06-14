@@ -1,0 +1,40 @@
+prompt APPLICATION 27084 - ניהול משימות - מדור פרויקטים-מקור (Working Copy: DAVID)
+--
+-- Application Export:
+--   Application:     27084
+--   Name:            ניהול משימות - מדור פרויקטים-מקור (Working Copy: DAVID)
+--   Date and Time:   07:20 Sunday June 14, 2026
+--   Exported By:     D0504123001@GMAIL.COM
+--   Flashback:       0
+--   Export Type:     Application Export
+--     Pages:                     26
+--       Items:                   84
+--       Computations:             1
+--       Validations:             12
+--       Processes:               28
+--       Regions:                 50
+--       Buttons:                 41
+--       Dynamic Actions:          9
+--     Shared Components:
+--       Logic:
+--         Build Options:          1
+--       Navigation:
+--         Lists:                  3
+--         Breadcrumbs:            1
+--           Entries:             17
+--       Security:
+--         Authentication:         2
+--         Authorization:         24
+--       User Interface:
+--         Themes:                 1
+--         Templates:
+--         LOVs:                   7
+--       PWA:
+--       Globalization:
+--       Reports:
+--       E-Mail:
+--     Supporting Objects:  Included
+--   Version:         26.1.0
+--   Instance ID:     63113759365424
+--
+

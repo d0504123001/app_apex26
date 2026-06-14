@@ -1,0 +1,112 @@
+prompt --application/shared_components/navigation/lists/page_navigation
+begin
+wwv_flow_imp_shared.create_list(
+ p_id=>wwv_flow_imp.id(13084571780867093019)
+,p_name=>'Page Navigation'
+,p_static_id=>'page-navigation'
+,p_version_scn=>'SH256:DfJScE2W0yQNSgulOspeW80REUcQ9jAMDDPfuah1SQY'
+,p_created_on=>wwv_flow_imp.dz('20260528060346Z')
+,p_updated_on=>wwv_flow_imp.dz('20260607090916Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_shared.create_list_item(
+ p_id=>wwv_flow_imp.id(13084575198022093024)
+,p_list_item_display_sequence=>80
+,p_list_item_link_text=>unistr('\05D8\05D1\05DC\05EA \05DE\05D3\05D3\05D9 \05D1\05D9\05E6\05D5\05E2\05D9\05DD')
+,p_static_id=>'performance-indicators'
+,p_list_item_link_target=>'f?p=&APP_ID.:14:&SESSION.::&DEBUG.::::'
+,p_list_item_icon=>'fa-table'
+,p_security_scheme=>wwv_flow_imp.id(14765154371503752233)
+,p_list_item_current_type=>'TARGET_PAGE'
+,p_created_on=>wwv_flow_imp.dz('20260528060346Z')
+,p_updated_on=>wwv_flow_imp.dz('20260603130121Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_shared.create_list_item(
+ p_id=>wwv_flow_imp.id(13084573708464093022)
+,p_list_item_display_sequence=>50
+,p_list_item_link_text=>unistr('\05D8\05D1\05DC\05EA \05E4\05E8\05D5\05D9\05E7\05D8\05D9\05DD')
+,p_static_id=>'projects'
+,p_list_item_link_target=>'f?p=&APP_ID.:8:&SESSION.::&DEBUG.::::'
+,p_list_item_icon=>'fa-plus-circle-o'
+,p_security_scheme=>wwv_flow_imp.id(14765154371503752233)
+,p_list_item_current_type=>'TARGET_PAGE'
+,p_created_on=>wwv_flow_imp.dz('20260528060346Z')
+,p_updated_on=>wwv_flow_imp.dz('20260603130337Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_shared.create_list_item(
+ p_id=>wwv_flow_imp.id(13084574705911093023)
+,p_list_item_display_sequence=>70
+,p_list_item_link_text=>unistr('\05E6\05E4\05D9\05D4 \05D1\05E2\05E8\05D9\05DB\05EA \05DE\05D5\05E2\05D3 \05DE\05E9\05D9\05DE\05D4')
+,p_static_id=>'requests-change-date'
+,p_list_item_link_target=>'f?p=&APP_ID.:12:&SESSION.::&DEBUG.::::'
+,p_list_item_icon=>'fa-table'
+,p_security_scheme=>wwv_flow_imp.id(14769107981781868419)
+,p_list_item_current_type=>'TARGET_PAGE'
+,p_created_on=>wwv_flow_imp.dz('20260528060346Z')
+,p_updated_on=>wwv_flow_imp.dz('20260607090916Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_shared.create_list_item(
+ p_id=>wwv_flow_imp.id(13084572215378093020)
+,p_list_item_display_sequence=>20
+,p_list_item_link_text=>unistr('\05D8\05D1\05DC\05EA \05D7\05D9\05D9\05DC\05D9\05DD')
+,p_static_id=>'soldiers'
+,p_list_item_link_target=>'f?p=&APP_ID.:2:&SESSION.::&DEBUG.::::'
+,p_list_item_icon=>'fa-user-circle'
+,p_security_scheme=>wwv_flow_imp.id(14765154371503752233)
+,p_list_item_current_type=>'TARGET_PAGE'
+,p_created_on=>wwv_flow_imp.dz('20260528060346Z')
+,p_updated_on=>wwv_flow_imp.dz('20260603120439Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_shared.create_list_item(
+ p_id=>wwv_flow_imp.id(13084574242261093023)
+,p_list_item_display_sequence=>60
+,p_list_item_link_text=>unistr('\05D4\05DE\05E9\05D9\05DE\05D5\05EA \05E9\05DC\05D9')
+,p_static_id=>'tasks'
+,p_list_item_link_target=>'f?p=&APP_ID.:10:&SESSION.::&DEBUG.::::'
+,p_list_item_icon=>'fa-ai-sparkle-scan'
+,p_security_scheme=>wwv_flow_imp.id(14769838737369234034)
+,p_list_item_current_type=>'TARGET_PAGE'
+,p_created_on=>wwv_flow_imp.dz('20260528060346Z')
+,p_updated_on=>wwv_flow_imp.dz('20260603120659Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_shared.create_list_item(
+ p_id=>wwv_flow_imp.id(13084572728808093021)
+,p_list_item_display_sequence=>30
+,p_list_item_link_text=>unistr('\05D8\05D1\05DC\05EA \05E6\05D5\05D5\05EA\05D9\05DD')
+,p_static_id=>'teams'
+,p_list_item_link_target=>'f?p=&APP_ID.:4:&SESSION.::&DEBUG.::::'
+,p_list_item_icon=>'fa-users-alt'
+,p_security_scheme=>wwv_flow_imp.id(14765154371503752233)
+,p_list_item_current_type=>'TARGET_PAGE'
+,p_created_on=>wwv_flow_imp.dz('20260528060346Z')
+,p_updated_on=>wwv_flow_imp.dz('20260603130057Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+wwv_flow_imp_shared.create_list_item(
+ p_id=>wwv_flow_imp.id(13983413960870719394)
+,p_list_item_display_sequence=>90
+,p_list_item_link_text=>unistr('\05E7\05E8\05D9\05D0\05D5\05EA \05DC\05D1\05D0\05D2\05D9\05DD')
+,p_static_id=>unistr('\05E7\05E8\05D9\05D0\05D5\05EA-\05DC\05D1\05D0\05D2\05D9\05DD')
+,p_list_item_link_target=>'f?p=&APP_ID.:16:&SESSION.::&DEBUG.::::'
+,p_list_item_icon=>'fa-bug'
+,p_security_scheme=>wwv_flow_imp.id(14769967928644891249)
+,p_list_item_current_type=>'TARGET_PAGE'
+,p_created_on=>wwv_flow_imp.dz('20260531085918Z')
+,p_updated_on=>wwv_flow_imp.dz('20260603120837Z')
+,p_created_by=>'D0504123001@GMAIL.COM'
+,p_updated_by=>'D0504123001@GMAIL.COM'
+);
+end;
+/
